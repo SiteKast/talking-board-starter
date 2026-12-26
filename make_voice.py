@@ -13,8 +13,13 @@ import numpy as np, pedalboard, sherpa_onnx, soundfile as sf
 from kokoro_onnx import Kokoro
 from scipy.signal import resample_poly
 
-# starter voice: (Kokoro voice, semitones to raise it)
-VOICES = {'Girl': ('af_heart', 3.4), 'Woman': ('af_heart', 0), 'Man': ('am_michael', 0)}
+# starter voice: (Kokoro voices to blend, semitones to raise it, formant shift, tempo)
+VOICES = {
+    'Girl': ({'af_heart': 1}, 3.4, 1.06, .92),
+    'Boy': ({'af_bella': .6, 'am_puck': .4}, 3.2, 1.08, .94),
+    'Woman': ({'af_heart': 1}, 0, 1, 1),
+    'Man': ({'am_michael': 1}, 0, 1, 1),
+}
 p = argparse.ArgumentParser()
 p.add_argument('words', nargs='*')
 p.add_argument('--list', help='text file with one phrase per line')
@@ -23,8 +28,9 @@ p.add_argument('--voice', choices=VOICES, default='Girl')
 p.add_argument('--out', default='new-voices')
 o = p.parse_args()
 words = o.words + ([x.strip() for x in open(o.list, encoding='utf-8') if x.strip()] if o.list else [])
-kokoro_voice, semis = VOICES[o.voice]
+blend, semis, formant, tempo = VOICES[o.voice]
 K = Kokoro(os.path.join(o.models, 'kokoro-v1.0.onnx'), os.path.join(o.models, 'voices-v1.0.bin'))
+style = sum(K.get_voice_style(v) * share for v, share in blend.items())
 
 def recognizer(size):
     d = os.path.join(o.models, f'sherpa-onnx-whisper-{size}.en', f'{size}.en-')
@@ -45,7 +51,7 @@ def hear(r, a):
     s = r.create_stream(); s.accept_waveform(16000, b); r.decode_stream(s)
     return s.result.text.strip()
 
-def young(a, formant=1.06, tempo=.92):
+def young(a):
     b = resample_poly(a, 100, round(100 * formant)).astype('f')
     return pedalboard.time_stretch(b, 24000, stretch_factor=tempo / formant,
         pitch_shift_in_semitones=semis - 12 * np.log2(formant), high_quality=True, preserve_formants=True)[0]
@@ -64,7 +70,7 @@ for w in words:
     text = (spoken or typed).rstrip('.!?'); text = text[0].upper() + text[1:]
     best = None
     for n, (end, speed) in enumerate((('.', .95), ('!', .92))):
-        a = K.create(text + end, voice=kokoro_voice, speed=speed, lang='en-us', trim=False)[0].squeeze()
+        a = K.create(text + end, voice=style, speed=speed, lang='en-us', trim=False)[0].squeeze()
         a = finish(young(a) if semis else a)
         r = score(text, hear(tiny, a)) if n == 0 else 0
         if r < 1: r = score(text, hear(small, a))
