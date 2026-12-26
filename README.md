@@ -3,7 +3,7 @@
 Free everyday pictures and recorded words for making a talking picture board. They go with the [Talking board prompt](https://claude.ai/artifact/NYsNpvusF5EM4kd1dVP27w).
 
 - `pictures.zip`: everyday pictures, 400 x 400 PNG. The same files are in `pictures/`.
-- `voices-girl.zip`, `voices-boy.zip`, `voices-woman.zip`, `voices-man.zip`: recorded words, one WAV per phrase (24 kHz, mono, 16-bit).
+- `voices-girl.zip`, `voices-woman.zip`, `voices-man.zip`: recorded words, one WAV per phrase (24 kHz, mono, 16-bit).
 - `samples/`: a short sample of each voice.
 - `words.txt`: every recorded phrase, one per line.
 - `check-by-ear.txt`: words the automatic checker was not sure about. In each voice zip they sit in a `check-by-ear` folder. Listen before using them.

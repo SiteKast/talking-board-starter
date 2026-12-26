@@ -14,7 +14,7 @@ from kokoro_onnx import Kokoro
 from scipy.signal import resample_poly
 
 # starter voice: (Kokoro voice, semitones to raise it)
-VOICES = {'Girl': ('af_heart', 3.4), 'Boy': ('am_puck', 4), 'Woman': ('af_heart', 0), 'Man': ('am_michael', 0)}
+VOICES = {'Girl': ('af_heart', 3.4), 'Woman': ('af_heart', 0), 'Man': ('am_michael', 0)}
 p = argparse.ArgumentParser()
 p.add_argument('words', nargs='*')
 p.add_argument('--list', help='text file with one phrase per line')
