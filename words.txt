@@ -1,0 +1,360 @@
+actions
+after
+afternoon
+all done
+apple
+arm
+art
+baby
+back
+backpack
+bad
+ball
+banana
+baseball
+basketball
+bathroom
+beach
+bedroom
+before
+belt
+big
+bike
+blocks
+body
+book
+bored
+broken
+brother
+burger
+bus
+bye
+candy
+car
+carrots
+cars
+chat
+cheese
+chicken
+chips
+chocolate milk
+close
+clothes
+cold
+come
+computer
+controller
+cookie
+crackers
+dad
+describe
+doctor
+I don't like
+draw
+drink
+drinks
+ears
+eat
+eggs
+excited
+eyes
+family
+fast
+feelings
+find
+first
+food
+foot
+football
+friend
+get
+give
+glasses
+go
+good
+grandma
+grandpa
+hand
+happy
+hat
+head
+help
+hi
+home
+homework
+hot chocolate
+hot
+how are you
+hurt
+I don't know
+I'm good
+I need a break
+I
+ice cream
+ice
+jacket
+juice
+jump
+later
+leave me alone
+leg
+lemonade
+level
+library
+like
+listen
+little
+look
+lose
+loud
+lunch
+mad
+make
+math
+me
+milk
+mom
+more
+morning
+mouth
+music
+my turn
+need
+new
+night
+no
+nose
+now
+open
+outside
+pajamas
+pants
+paper
+park
+pasta
+pause
+pencil
+people
+pizza
+places
+play
+playground
+please
+pool
+popcorn
+proud
+put
+puzzle
+quiet
+race
+read
+recess
+restaurant
+rice
+run
+sad
+sandwich
+scared
+school
+science
+share
+shirt
+shoes
+shorts
+sick
+silly
+sister
+sit
+sleep
+slow
+smoothie
+snacks
+soccer
+socks
+sorry
+sports
+stand
+start over
+stop
+store
+swim
+swimsuit
+tablet
+teacher
+teeth
+thank you
+that's cool
+that's funny
+then
+time
+tired
+today
+tomorrow
+try
+tummy
+turn off
+turn on
+two players
+underwear
+video games
+wait
+walk
+want
+wash
+watch
+water
+what's that
+what
+where
+who
+win
+worried
+write
+yes
+yesterday
+yogurt
+you
+I want
+I don't want
+I need
+good morning
+good night
+I love you
+your turn
+come here
+again
+different
+same
+I like it
+I don't like it
+when
+why
+hungry
+thirsty
+apple juice
+soda
+breakfast
+dinner
+snack
+grapes
+strawberry
+orange
+watermelon
+corn
+potato
+french fries
+chicken nuggets
+hamburger
+hot dog
+spaghetti
+macaroni and cheese
+peanut butter and jelly
+soup
+bread
+toast
+egg
+bacon
+pancakes
+waffles
+cereal
+oatmeal
+pretzels
+cake
+chocolate
+ketchup
+fish
+beans
+salad
+frustrated
+okay
+too loud
+too bright
+I feel sick
+my tummy hurts
+my head hurts
+my ear hurts
+my throat hurts
+my tooth hurts
+I need to use the bathroom
+wash hands
+brush teeth
+bath
+shower
+get dressed
+coat
+blanket
+pillow
+medicine
+bandage
+tissue
+bed
+wake up
+sit down
+stand up
+nurse
+therapist
+dog
+cat
+church
+inside
+kitchen
+living room
+farm
+zoo
+movie theater
+read a book
+dance
+sing
+color
+paint
+bubbles
+swing
+slide
+game
+phone
+television
+movie
+toys
+doll
+train
+truck
+play dough
+stickers
+hug
+tickle
+high five
+up
+down
+in
+out
+on
+off
+old
+clean
+dirty
+red
+blue
+green
+yellow
+purple
+pink
+black
+white
+brown
+one
+two
+three
+four
+five
+six
+seven
+eight
+nine
+ten
+Monday
+Tuesday
+Wednesday
+Thursday
+Friday
+Saturday
+Sunday

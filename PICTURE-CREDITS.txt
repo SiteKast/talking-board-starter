@@ -1,0 +1,22 @@
+PICTURE CREDITS - keep this file with the pictures
+
+Most pictures come from these two free sets:
+
+1. Fluent Emoji, copyright (c) Microsoft Corporation, MIT License
+   https://github.com/microsoft/fluentui-emoji
+   Full license text: LICENSE-FLUENT-EMOJI.txt
+
+2. Mulberry Symbols, https://mulberrysymbols.org
+   https://github.com/mulberrysymbols/mulberry-symbols
+   Creative Commons Attribution-ShareAlike (CC BY-SA)
+   https://creativecommons.org/licenses/by-sa/4.0/
+
+CHANGES: pictures were resized to 400 x 400 PNG. Some were edited or combined
+with others, and a few were drawn from scratch.
+
+SHARING: the picture set, including the edited, combined and newly drawn
+pictures, is shared under CC BY-SA 4.0. You may use, share and change it if
+you keep these credits, say what you changed, and share your version under
+the same license. Fluent Emoji originals stay under the MIT License.
+
+Microsoft and Mulberry Symbols did not make or endorse this set.
