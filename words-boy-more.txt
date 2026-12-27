@@ -1,0 +1,852 @@
+auntie
+uncle
+cousin
+nana
+papa
+neighbor
+classmate
+babysitter
+dentist
+firefighter
+police officer
+bus driver
+coach
+kids
+everyone
+boy
+girl
+man
+woman
+he
+she
+they
+we
+it
+my
+mine
+your
+his
+her
+our
+this
+that
+these
+those
+here
+there
+is
+are
+am
+was
+do
+don't
+can
+can't
+will
+won't
+have
+has
+had
+not
+and
+or
+but
+because
+with
+to
+for
+from
+at
+of
+the
+a
+some
+all
+none
+any
+another
+other
+both
+every
+too
+very
+really
+maybe
+almost
+always
+never
+sometimes
+again please
+how
+which
+how many
+how much
+ask
+answer
+bring
+build
+buy
+call
+carry
+catch
+choose
+clap
+climb
+count
+cry
+cut
+do it
+drive
+fall
+feel
+fix
+fold
+follow
+hide
+hit
+hold
+hop
+kick
+kiss
+know
+laugh
+learn
+leave
+let's go
+let go
+lie down
+miss
+move
+pick
+pour
+press
+pull
+push
+rest
+ride
+roll
+say
+see
+shake
+show me
+spin
+squeeze
+start
+stay
+stir
+take
+talk
+tell
+think
+throw
+tie
+touch
+turn
+use
+visit
+whisper
+work
+yell
+zip
+I want more
+I want that
+I want to go
+I want to play
+I want to eat
+I want a drink
+I want to go home
+I want to go outside
+I want help
+I want to stop
+I want to watch
+I want to sleep
+I want a hug
+I want my mom
+I want my dad
+I need help
+I need medicine
+I need water
+I need space
+I need quiet
+I need my glasses
+I need a tissue
+I need a doctor
+can I have it
+can I go
+can we play
+can you help me
+come with me
+come play with me
+look at this
+look at me
+let me try
+let me do it
+I can do it
+I did it
+all by myself
+not now
+not that one
+that one
+this one
+something else
+I changed my mind
+I'm not done
+I'm finished
+wait for me
+my turn please
+leave it alone
+stop it
+don't touch
+don't do that
+go away
+please stop
+give it back
+that's mine
+that's wrong
+that's right
+try again
+one more time
+be careful
+watch out
+I'm happy
+I'm sad
+I'm mad
+I'm scared
+I'm tired
+I'm hungry
+I'm thirsty
+I'm hot
+I'm cold
+I'm sick
+I'm hurt
+I'm bored
+I'm excited
+I'm okay
+I'm not okay
+I'm frustrated
+I'm worried
+I'm lonely
+I'm sorry
+I'm sleepy
+I'm full
+I'm lost
+I miss you
+I like you
+I like that
+I don't feel good
+it hurts
+it hurts here
+I'm going to throw up
+I had an accident
+my nose is running
+I have a headache
+I'm itchy
+I'm dizzy
+I can't breathe well
+it's too hot
+it's too cold
+it's scary
+it's funny
+calm
+nervous
+surprised
+confused
+lonely
+shy
+grumpy
+jealous
+sleepy
+hopeful
+brave
+disappointed
+embarrassed
+how are you today
+I'm fine
+nice to meet you
+what's your name
+see you later
+see you tomorrow
+good afternoon
+have a good day
+excuse me
+you're welcome
+no thank you
+yes please
+happy birthday
+congratulations
+good job
+awesome
+cool
+wow
+oh no
+uh oh
+yay
+yum
+yuck
+oops
+just kidding
+tell me more
+tell me a story
+I have a question
+I have something to say
+I don't understand
+say it again
+what are you doing
+where are we going
+when are we going
+who is that
+what is it
+what happened
+why not
+is it my turn
+are we there yet
+what time is it
+what's next
+blueberries
+raspberries
+peach
+pear
+pineapple
+mango
+lemon
+lime
+cherry
+raisins
+applesauce
+fruit
+vegetables
+broccoli
+green beans
+peas
+cucumber
+tomato
+lettuce
+onion
+pepper
+pickle
+avocado
+mushroom
+sweet potato
+mashed potatoes
+meatballs
+meat
+turkey
+ham
+steak
+sausage
+shrimp
+taco
+burrito
+quesadilla
+noodles
+ramen
+macaroni
+grilled cheese
+muffin
+bagel
+donut
+cupcake
+pie
+brownie
+pudding
+jello
+popsicle
+milkshake
+marshmallow
+gum
+lollipop
+honey
+jelly
+peanut butter
+butter
+syrup
+mustard
+mayonnaise
+ranch
+salt
+sugar
+tea
+coffee
+orange juice
+grape juice
+sports drink
+hot cocoa
+water bottle
+cup
+straw
+plate
+bowl
+fork
+spoon
+knife
+napkin
+lunchbox
+nuts
+granola
+trail mix
+hair
+finger
+toe
+knee
+elbow
+shoulder
+neck
+chest
+bottom
+tongue
+chin
+cheek
+face
+skin
+throat
+ear
+eye
+tooth
+dress
+skirt
+sweater
+sweatshirt
+boots
+sandals
+sneakers
+gloves
+mittens
+scarf
+bathing suit
+raincoat
+umbrella
+diaper
+pull up
+jeans
+pocket
+button
+zipper
+watch the clock
+soap
+towel
+toothbrush
+toothpaste
+shampoo
+hairbrush
+comb
+toilet
+toilet paper
+sink
+bathtub
+potty
+flush
+wash my face
+brush my hair
+take a bath
+take a shower
+change my clothes
+lotion
+sunscreen
+haircut
+nap
+bedtime
+wake me up
+classroom
+desk
+chair
+table
+marker
+crayon
+scissors
+glue
+ruler
+eraser
+notebook
+folder
+calculator
+test
+spelling
+reading
+writing
+history
+gym class
+art class
+music class
+circle time
+story time
+snack time
+lunch time
+line up
+raise my hand
+field trip
+principal
+aide
+bell
+locker
+cafeteria
+computer lab
+speech
+occupational therapy
+physical therapy
+break time
+free time
+clean up
+house
+apartment
+yard
+garage
+stairs
+door
+window
+couch
+lamp
+light
+fan
+refrigerator
+microwave
+oven
+trash
+laundry
+garden
+porch
+basement
+closet
+key
+clock
+mirror
+picture
+camera
+battery
+charger
+headphones
+remote
+keyboard
+mouse
+screen
+volume up
+volume down
+turn it up
+turn it down
+play it again
+next song
+pause it
+video
+show
+app
+website
+email
+message
+call me
+password
+internet
+hospital
+doctor's office
+dentist office
+pharmacy
+bank
+post office
+gas station
+mall
+grocery store
+toy store
+bakery
+coffee shop
+movies
+museum
+aquarium
+amusement park
+water park
+lake
+river
+mountain
+woods
+camp
+hotel
+airport
+bridge
+street
+parking lot
+city
+country
+party
+birthday party
+swimming lesson
+friend's house
+grandma's house
+airplane
+helicopter
+boat
+ship
+motorcycle
+taxi
+van
+fire truck
+ambulance
+police car
+tractor
+bulldozer
+rocket
+scooter
+skateboard
+wagon
+wheelchair
+walker
+seat belt
+car seat
+bird
+fish tank
+rabbit
+hamster
+horse
+cow
+pig
+sheep
+goat
+duck
+chick
+frog
+turtle
+snake
+lizard
+spider
+bug
+bee
+butterfly
+ant
+lion
+tiger
+bear
+elephant
+giraffe
+monkey
+zebra
+kangaroo
+penguin
+owl
+dolphin
+whale
+shark
+octopus
+crab
+dinosaur
+unicorn
+dragon
+puppy
+kitten
+pet
+animal
+sun
+moon
+star
+cloud
+rain
+snow
+wind
+storm
+thunder
+lightning
+rainbow
+sky
+tree
+flower
+grass
+leaf
+rock
+sand
+water play
+dirt
+mud
+fire
+ice cube
+sunny
+rainy
+cloudy
+windy
+snowy
+weather
+spring
+summer
+fall season
+winter
+hide and seek
+tag
+board game
+card game
+cards
+dice
+checkers
+chess
+bowling
+hockey
+tennis
+golf
+volleyball
+karate
+gymnastics
+cheerleading
+trampoline
+seesaw
+sandbox
+monkey bars
+kite
+balloon
+robot
+action figure
+stuffed animal
+teddy bear
+puppet
+dollhouse
+toy car
+building bricks
+slime
+clay
+beads
+craft
+coloring book
+comic book
+magic trick
+joke
+story
+song
+drum
+guitar
+piano
+sing a song
+dance party
+race me
+you win
+I win
+good game
+play again
+my favorite
+favorite color
+favorite food
+favorite show
+heavy
+light weight
+long
+short
+tall
+small
+huge
+tiny
+round
+square
+circle
+triangle
+rectangle
+heart
+soft
+hard
+smooth
+rough
+sticky
+wet
+dry
+sharp
+broken toy
+full
+empty
+easy
+difficult
+first one
+last
+next
+middle
+top
+bottom shelf
+front
+behind
+under
+over
+next to
+between
+around
+near
+far
+left
+right
+high
+low
+early
+late
+soon
+pretty
+ugly
+nice
+mean
+smart
+funny
+strong
+weak
+special
+important
+ready
+not ready
+busy
+sweet
+sour
+salty
+spicy
+crunchy
+delicious
+gross
+stinky
+same thing
+gold
+silver
+gray
+tan
+eleven
+twelve
+thirteen
+fourteen
+fifteen
+sixteen
+seventeen
+eighteen
+nineteen
+twenty
+thirty
+forty
+fifty
+sixty
+seventy
+eighty
+ninety
+one hundred
+zero
+half
+minute
+hour
+day
+week
+weekend
+month
+year
+birthday
+holiday
+vacation
+tonight
+this morning
+this afternoon
+every day
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+November
+December
+Christmas
+Halloween
+Thanksgiving
+Easter
+Hanukkah
+New Year
+Valentine's Day
+present
+costume
+trick or treat
+decorations
+candles

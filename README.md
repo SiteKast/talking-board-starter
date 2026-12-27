@@ -4,8 +4,9 @@ Free everyday pictures and recorded words for making a talking picture board. Th
 
 - `pictures.zip`: everyday pictures, 400 x 400 PNG. The same files are in `pictures/`.
 - `voices-girl.zip`, `voices-boy.zip`, `voices-woman.zip`, `voices-man.zip`: recorded words, one WAV per phrase (24 kHz, mono, 16-bit).
+- `voices-boy-more.zip` and `words-boy-more.txt`: hundreds of extra everyday words in the Boy voice, and the list of them.
 - `samples/`: a short sample of each voice.
-- `words.txt`: every recorded phrase, one per line.
+- `words.txt`: the phrases every voice has, one per line.
 - `check-by-ear.txt`: words the automatic checker was not sure about. In each voice zip they sit in a `check-by-ear` folder. Listen before using them.
 - `make_voice.py`: records more words in the Girl, Woman and Man voices.
 - `make_boy_voice.py` and `boy-reference.wav`: record more words in the Boy voice. This needs a much bigger download from huggingface.co, so it may not work in a regular Claude chat. Without it, new words can't match the Boy voice.

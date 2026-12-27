@@ -5,3 +5,4 @@ Girl: fast, mouth, six
 Boy: television
 Woman: fast, mouth, sit
 Man: fast, hat, shorts, tummy, fish, coat
+Boy, extra words: are, am, pear, ramen, eleven
