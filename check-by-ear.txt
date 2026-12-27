@@ -2,6 +2,6 @@ The automatic checker was not sure about these clips. They are in the
 check-by-ear folder of each voice zip. Listen before using them.
 
 Girl: fast, mouth, six
-Boy: mouth, doll
+Boy: television
 Woman: fast, mouth, sit
 Man: fast, hat, shorts, tummy, fish, coat

@@ -7,11 +7,12 @@ Free everyday pictures and recorded words for making a talking picture board. Th
 - `samples/`: a short sample of each voice.
 - `words.txt`: every recorded phrase, one per line.
 - `check-by-ear.txt`: words the automatic checker was not sure about. In each voice zip they sit in a `check-by-ear` folder. Listen before using them.
-- `make_voice.py`: records more words in the same voices.
+- `make_voice.py`: records more words in the Girl, Woman and Man voices.
+- `make_boy_voice.py` and `boy-reference.wav`: record more words in the Boy voice. This needs a much bigger download from huggingface.co, so it may not work in a regular Claude chat. Without it, new words can't match the Boy voice.
 
 A file name is the phrase in lowercase, with only letters, numbers, apostrophes and single spaces. "I want" is `i want.wav`. In `pictures/`, spaces and apostrophes are dashes.
 
-The voices are computer voices made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0). They are not recordings of real children or adults. No one has listened to every clip, so please check them before use.
+The Girl, Woman and Man voices are computer voices made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0). The Boy voice is a made-up computer voice made with [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) (Apache 2.0), and `boy-reference.wav` is computer-made too. None of them are recordings of real children or adults. No one has listened to every clip, so please check them before use.
 
 This is a computer learning companion. It does not replace an AAC device or app, or advice from a speech therapist.
 

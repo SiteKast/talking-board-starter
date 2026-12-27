@@ -1,4 +1,5 @@
-"""Record more words in the starter set voices.
+"""Record more words in the starter set's Girl, Woman and Man voices.
+The Boy voice comes from a different tool: see make_boy_voice.py.
 
 pip install kokoro-onnx sherpa-onnx pedalboard scipy soundfile
 Put these in one folder:
@@ -16,7 +17,6 @@ from scipy.signal import resample_poly
 # starter voice: (Kokoro voices to blend, semitones to raise it, formant shift, tempo)
 VOICES = {
     'Girl': ({'af_heart': 1}, 3.4, 1.06, .92),
-    'Boy': ({'af_bella': .6, 'am_puck': .4}, 3.2, 1.08, .94),
     'Woman': ({'af_heart': 1}, 0, 1, 1),
     'Man': ({'am_michael': 1}, 0, 1, 1),
 }
